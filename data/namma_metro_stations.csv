@@ -1,0 +1,9 @@
+station_code,station_name,line,latitude,longitude,daily_miles_traveled,alerts_given_out
+STN-001,Majestic (Kempegowda),Purple/Green,12.9756,77.5728,412500.5,14
+stn_002,MG Road,Purple,12.9755,77.6066,198400.0,5
+STN-003,Indiranagar,Purple,12.9784,77.6408,165200.0,7
+STN-004,JP Nagar,Green,12.9073,77.5731,134800.0,3
+STN-005,RV Road,Green/Yellow,12.9214,77.5801,158900.0,9
+STN-006,Silk Board,Yellow,12.9177,77.6238,275000.0,18
+BAD-99,Test Yard,Red,0.0,0.0,0.0,0
+DAS-777,Satya Sai Hospital,Pink,6958.34,343.43,67.7,5
